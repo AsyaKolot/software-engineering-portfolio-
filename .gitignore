@@ -1,0 +1,65 @@
+# Build & compilation artifacts
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+bld/
+[Aa]ppPackages/
+[Aa]rtifacts/
+
+# IDE & editor settings
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+*.dbmdl
+*.jfm
+*.code-workspace
+
+# NuGet packages
+packages/
+*.nupkg
+*.snupkg
+
+# Test results & logs
+TestResults/
+*.log
+
+# Archives & compressed duplicates
+*.zip
+*.7z
+*.rar
+*.tar.gz
+
+# Large datasets (exceeding GitHub limits)
+globalterrorismdb_0718dist.csv
+
+# Security & private keys (never commit!)
+*.ppk
+*.pub
+*.pem
+*.key
+*.pfx
+.env
+.env.*
+Private.ppk
+КОМП.МЕРЕЖІ/Public
+
+# Excluded folders & temporary files
+Adobe_the_all/
+Anastasiia_Kolot/
+C#2repository/AnastasiiaKolot/
+C#2repository/Anastasiia_Kolot/
+ОрганізаціяБазДаних/Blank diagram_ Lucidchart_files/
+.gitignore.txt
+Projects.sln
+**/Новий Текстовий документ.txt
+~$*
+Thumbs.db
+.DS_Store

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ExpenseAnalyzer.App/ExpenseAnalyzer.App.csproj" />
+  <Project Path="ExpenseAnalyzer/FinanceAnalytics.csproj" />
+</Solution>

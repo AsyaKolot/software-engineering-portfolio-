@@ -1,0 +1,26 @@
+<Solution>
+  <Project Path="ATM/ATM.csproj" Id="4ae42784-f522-4ff7-92b7-9d098f0f8483" />
+  <Project Path="Caculator/Caculator.csproj" Id="9474bf14-2f77-4dfc-87cc-14b6b0f7cce0" />
+  <Project Path="FileSystemAndRad/FileSystemAndRad.csproj" Id="7b9740fa-5d59-42c0-ade4-cfbf61e2d434" />
+  <Project Path="FinalProject(FORwhileIFelse)/FinalProject(FORwhileIFelse).csproj" Id="244b1f8c-0914-4225-b0d8-c97a1f95ed38" />
+  <Project Path="Game_Guess the number/Game_Guess the number.csproj" Id="2107312b-6ec2-44fe-8e39-312c3bdae851" />
+  <Project Path="Level#3.2/Level#3.2.csproj" Id="1c8af12b-faad-4959-8688-e96a3dd41142" />
+  <Project Path="Level#3/Level#3.csproj" />
+  <Project Path="Level#4(multiplication table)/Level#4(multiplication table).csproj" Id="1d10acbb-23f4-4c38-9545-960273571f9f" />
+  <Project Path="Level4.2(Password)/Level4.2(Password).csproj" Id="cf5069ff-576e-4efb-8293-121797a5e034" />
+  <Project Path="MyProjectLearning/MyProjectLearning.csproj" Id="c3d2fbea-0645-47ef-8f8d-8dffeffeb2d7" />
+  <Project Path="MySummerLearning/MySummerLearning.csproj" />
+  <Project Path="NewLevel1/NewLevel1.csproj" Id="7afaad2d-8211-4985-ab1c-8ebe63274569" />
+  <Project Path="NewLevel2/NewLevel2.csproj" Id="5b0490c9-ea91-459a-aae5-6d53937cac25" />
+  <Project Path="OOP(CatInformation)/OOP(CatInformation).csproj" Id="3c14eb32-6cee-4138-996b-716d63c025a5" />
+  <Project Path="OOPCours/OOPCours.csproj" Id="53827092-d6e9-4017-bd29-c1f8b081f2b1" />
+  <Project Path="Practicum/Practicum.csproj" Id="bba66f74-a4b2-40d9-8c43-90e03b75d6dc" />
+  <Project Path="Practicum2/Practicum2.csproj" Id="5ec889b3-5c53-4447-9c1a-31d616607450" />
+  <Project Path="Practicum3/Practicum3.csproj" Id="39c2b144-d1b4-4730-9a44-d7ee3dcf42c2" />
+  <Project Path="Practicum4/Practicum4.csproj" Id="2a949456-ab0b-49cb-bbda-f1927e0679af" />
+  <Project Path="Practicum5/Practicum5.csproj" Id="d61504ad-00ee-4c6e-9b4f-6ca7da935b36" />
+  <Project Path="Practicum6/Practicum6.csproj" Id="c9e938c4-d385-4866-ab5b-37b6fad4dafa" />
+  <Project Path="Practicum7/Practicum7.csproj" Id="3bcaf378-f1ad-4110-a324-d5196d85e373" />
+  <Project Path="Practicum8/Practicum8.csproj" Id="9eb79777-0fcf-4433-882a-2c460b6c3f60" />
+  <Project Path="TryCatch/TryCatch.csproj" Id="67b1672c-468c-4b53-b5ca-84ce333d2b55" />
+</Solution>

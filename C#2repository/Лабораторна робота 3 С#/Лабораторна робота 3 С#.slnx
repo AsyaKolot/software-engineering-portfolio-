@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="GtdAnalytics.Data/GtdAnalytics.Data.csproj" />
+  <Project Path="GtdAnalytics.Repositories/GtdAnalytics.Repositories.csproj" />
+  <Project Path="GtdAnalytics.Services/GtdAnalytics.Services.csproj" />
+  <Project Path="GtdAnalytics.UI/GtdAnalytics.UI.csproj" />
+</Solution>

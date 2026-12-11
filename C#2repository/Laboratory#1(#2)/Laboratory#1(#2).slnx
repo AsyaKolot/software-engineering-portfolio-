@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Laboratory#1(#2)/Laboratory#1(#2).csproj" />
+  <Project Path="MovieCatalog.Data/Data.csproj" />
+  <Project Path="MovieCatalog.Domain/Domain.csproj" />
+</Solution>
